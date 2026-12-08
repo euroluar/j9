@@ -1,6 +1,6 @@
 # Política de privacidad — J9 · Teclado Guaraní – Jopara
 
-Última actualización: 8 de diciembre de 2026
+Última actualización: 9 de diciembre de 2026
 
 J9 es un teclado predictivo de 9 teclas para guaraní, jopara y español, creado por Raúl (euroluar), Paraguay, con asistencia de inteligencia artificial.
 
@@ -8,6 +8,7 @@ J9 es un teclado predictivo de 9 teclas para guaraní, jopara y español, creado
 
 - **Lo que escribís** se procesa solo dentro de tu celular para sugerir palabras. No se guarda en ningún servidor ni se envía a nadie.
 - **Palabras aprendidas**: J9 guarda en tu celular las palabras que usás y con qué frecuencia, para ordenar mejor las sugerencias. Podés borrarlas cuando quieras desde la app («Borrar todo lo aprendido»), o desinstalando la app.
+- **Copia de seguridad y cambio de teléfono**: si tenés activada la copia de seguridad de Android, las palabras aprendidas y los ajustes de J9 se incluyen en la copia de tu cuenta de Google, que administra Google y no J9, para recuperarlos en un teléfono nuevo. También podés exportarlas a un archivo e importarlas desde la app; ese archivo queda donde vos lo guardes.
 - **Contraseñas**: en los campos de contraseña J9 no sugiere ni aprende nada.
 - **Dictado por voz**: el botón 🎤 abre el dictado por voz que tenga instalado tu celular (por ejemplo, el de Google). J9 no graba ni recibe audio; ese servicio tiene su propia política de privacidad.
 
